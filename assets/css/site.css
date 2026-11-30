@@ -136,6 +136,19 @@ main{display:block}
 .site-footer a:hover{color:var(--gold-2)}
 .site-footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:1.2rem;font-size:.9rem;color:#9c8c72}
 
+
+/* Reserve / shop links */
+.reserve{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .55rem;margin:1.05rem 0 0}
+.reserve-label{font-family:var(--display);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;color:var(--gold);margin-right:.15rem}
+.reserve a{display:inline-flex;align-items:center;gap:.4rem;text-decoration:none;color:#f3e7cf;background:rgba(255,255,255,.1);border:1px solid rgba(217,164,65,.4);border-radius:4px;padding:.28rem .5rem;font-family:var(--display);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.reserve a:hover{background:rgba(217,164,65,.22);color:var(--gold-2)}
+.reserve a img{height:24px;width:auto;border-radius:2px;display:block;background:#fff}
+.reserve a img[src*="bog-ide"],.reserve a img[src*="gucca"]{height:26px;border-radius:4px}
+.section .reserve,.book .reserve{margin-top:1.2rem}
+.section .reserve-label,.book .reserve-label{color:var(--rust)}
+.section .reserve a,.book .reserve a{color:var(--ink);background:#fff;border-color:var(--line)}
+.section .reserve a:hover,.book .reserve a:hover{border-color:var(--gold);color:var(--ink)}
+
 /* Responsive */
 @media (max-width:960px){
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
