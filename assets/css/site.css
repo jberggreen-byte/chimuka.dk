@@ -143,7 +143,7 @@ main{display:block}
 .reserve a{display:inline-flex;align-items:center;gap:.4rem;text-decoration:none;color:#f3e7cf;background:rgba(255,255,255,.1);border:1px solid rgba(217,164,65,.4);border-radius:4px;padding:.28rem .5rem;font-family:var(--display);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .reserve a:hover{background:rgba(217,164,65,.22);color:var(--gold-2)}
 .reserve a img{height:24px;width:auto;border-radius:2px;display:block;background:#fff}
-.reserve a img[src*="bog-ide"],.reserve a img[src*="gucca"]{height:26px;border-radius:4px}
+.reserve a img[src*="bog-ide"],.reserve a img[src*="gucca"],.reserve a img[src*="skriveforlaget"]{height:26px;border-radius:4px}
 .section .reserve,.book .reserve{margin-top:1.2rem}
 .section .reserve-label,.book .reserve-label{color:var(--rust)}
 .section .reserve a,.book .reserve a{color:var(--ink);background:#fff;border-color:var(--line)}
